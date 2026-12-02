@@ -8,8 +8,6 @@ Follow ICICI Bank from its price chart to quarterly earnings and broker targets,
 
 https://github.com/user-attachments/assets/8436fb98-bfa7-46cf-92c5-f786774b762f
 
-[Explore ICICI Bank in the terminal](https://market-analysis.ompathak.dev/c/ICICIBANK/des) · [Download the MP4](docs/demo/icici-bank.mp4?raw=1)
-
 ## Repository guide
 
 - Start here: [`AGENTS.md`](AGENTS.md) (codebase map and conventions)
